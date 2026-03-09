@@ -1,10 +1,29 @@
 ### Hi there 👋
-I am a **React developer**, specializing in using **NextJS** and **TypeScript** to create high-performing and scalable applications. I leverage my experience in styling and presentation to compile my code with **Sass** and ensure a smooth user experience. Currently actively seeking a position as a developer, I am excited to join a dynamic team and contribute to challenging projects.
-Come see [my portfolio](https://hadrien-smet-my-portfolio.vercel.app/).
+
+I'm a **Full-Stack Developer** from Brussels who enjoys building **clean, scalable, and user-focused applications**.
+
+I mainly work with **React, TypeScript, and Node.js**, and I enjoy designing both the **frontend experience** and the **backend architecture** that powers it. I care about writing **maintainable code**, improving performance, and creating smooth user interfaces.
+
+Over the past few years I’ve worked on modern web applications using technologies such as **React, React Native, Next.js, Node.js, and AWS**, both professionally and through personal projects.
+
+I’m currently **looking for new opportunities** where I can contribute to meaningful products, collaborate with passionate developers, and keep growing as an engineer.
+
+👉 Come take a look at **[my portfolio](https://hadri-smet-portfolio.netlify.app/en/)**
+
+
+---
 
 ### Bonjour 👋
-Je suis un **développeur React**, spécialisé dans l'utilisation de **NextJS** et **TypeScript** pour créer des applications performantes et évolutives. Je m'appuie sur mon expérience en matière de styles et de présentation pour compiler mon code avec **Sass** et garantir une expérience utilisateur fluide. Actuellement en recherche active d'un poste en tant que développeur, je suis enthousiaste à l'idée de rejoindre une équipe dynamique et de contribuer à des projets stimulants.
-Venez voir [mon portfolio](https://hadrien-smet-my-portfolio.vercel.app/).
+
+Je suis un **développeur Full-Stack** basé à Bruxelles, passionné par la création d’**applications performantes, propres et évolutives**.
+
+Je travaille principalement avec **React, TypeScript et Node.js**, et j’aime autant concevoir **l’expérience utilisateur côté front-end** que **l’architecture côté back-end**. J’accorde beaucoup d’importance à la **qualité du code**, aux performances et à la maintenabilité.
+
+Ces dernières années, j’ai développé plusieurs applications web modernes avec des technologies comme **React, React Native, Next.js, Node.js et AWS**, aussi bien dans un contexte professionnel que sur des projets personnels.
+
+Je suis actuellement **à la recherche de nouvelles opportunités** pour rejoindre une équipe motivée, contribuer à des produits ambitieux et continuer à progresser comme développeur.
+
+👉 Venez découvrir **[mon portfolio](https://hadri-smet-portfolio.netlify.app/en/)**
 <!--
 **HadrienSmet/HadrienSmet** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
