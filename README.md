@@ -21,7 +21,7 @@ Most of my professional work lives in private repositories; here is what it look
 
 ## Open-source projects
 
-- **[Leonor](https://github.com/HadrienSmet/interpetors_monorepo)** — preparation tool for conference interpreters: PDF annotation, vocabulary extraction, end-to-end encryption in the browser. NestJS, Prisma/PostgreSQL, Redis, S3, React 19.
+- **[InterPrep](https://github.com/HadrienSmet/InterPrep)** — preparation tool for conference interpreters: PDF annotation, vocabulary extraction, end-to-end encryption in the browser. NestJS, Prisma/PostgreSQL, Redis, S3, React 19.
 - **[claude-manager](https://github.com/HadrienSmet/claude-manager)** — desktop app that runs AI coding agents on isolated git branches with human review before commit. Tauri, React, Fastify, Vitest.
 
 ## Stack
